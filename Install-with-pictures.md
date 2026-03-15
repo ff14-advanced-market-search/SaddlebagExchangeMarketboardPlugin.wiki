@@ -1,6 +1,8 @@
 # Install Step-by-Step
 
-Heres pics on how to install while in development
+Heres pics on how to install while in development.
+
+When this is added to the official dalamud plugin list feel free to disregard this guide.
 
 ## 1. Open **XIVLauncher** / **Dalamud** → **Settings** → **Experimental**.
 
