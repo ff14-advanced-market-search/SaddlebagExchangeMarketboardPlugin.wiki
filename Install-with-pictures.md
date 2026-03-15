@@ -31,6 +31,13 @@ When this is added to the official dalamud plugin list feel free to disregard th
 
 ## 4. Use the commands or hit one of the buttons to open it and start trading!
 
+Slash commands, either works.
+
+```
+/sbex
+/saddlebagexchange
+```
+
 <img width="992" height="612" alt="image" src="https://github.com/user-attachments/assets/7d1d7c4b-6faf-4ee8-9e36-6ee7786230a2" />
 
 <img width="920" height="763" alt="image" src="https://github.com/user-attachments/assets/f821bf26-dd84-4f5e-b193-64a1e59c2179" />
